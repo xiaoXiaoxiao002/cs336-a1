@@ -15,3 +15,5 @@
 - `data/token`: 数据集 tokenize 后的保存路径
 
 默认用了 swanlab 进行记录，如果不需要 swanlab 去 `cs336_basics/train.py` 注释/删掉相关代码。
+
+swanlab: https://swanlab.cn/@xiaoXiao002/cs336-assignment1
