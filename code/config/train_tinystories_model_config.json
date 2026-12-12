@@ -1,0 +1,38 @@
+{
+  "dataset": "tinystories",
+  "model_config": {
+    "vocab_size": 10000,
+    "context_length": 256,
+    "num_layers": 4,
+    "num_heads": 16,
+    "d_model": 512,
+    "d_ff": 1344,
+    "rope_theta": 10000
+  },
+  "optimizer_config": {
+    "learning_rate": 1e-4,
+    "weight_decay": 0.01,
+    "betas": [0.9, 0.95],
+    "max_norm": 1.0
+  },
+  "train_config": {
+    "epoch": 0.5,
+    "batch_size": 32,
+    "context_length": 256,
+    "clip_value": 1.0,
+    "checkpoint_freq": 2000,
+    "valid_freq": 500,
+    "valid_batch_size": 32,
+    "valid_batches": 10,
+    "log_freq": 10
+  },
+  "data_paths": {
+    "train_data": "./data/token/tinystories_train.npy",
+    "valid_data": "./data/token/tinystories_valid.npy",
+    "checkpoint_load": "",
+    "checkpoint_save": "./data/checkpoint/checkpoint_v0_{}.pt",
+    "model_path": "./data/model/tinystories_model.pt",
+    "vocab_path": "./data/bpe/bpe_tinystories_vocab.pkl",
+    "merges_path": "./data/bpe/bpe_tinystories_merges.pkl"
+  }
+}
